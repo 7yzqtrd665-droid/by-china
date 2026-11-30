@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Angie by BuyChina — выкуп и доставка из Китая в Европу</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,51 +18,51 @@
         <span class="brand-sub">by BuyChina</span>
       </a>
 
-      <nav id="main-nav" class="main-nav">
-        <a href="#about" data-i18n="nav_about">О нас</a>
-        <a href="#platforms" data-i18n="nav_platforms">Площадки</a>
-        <a href="#steps" data-i18n="nav_steps">Как заказать</a>
-        <a href="#delivery" data-i18n="nav_delivery">Доставка</a>
-        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <nav class="main-nav" id="main-nav">
+        <a href="#about">О нас</a>
+        <a href="#platforms">Площадки</a>
+        <a href="#steps">Как заказать</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#faq">FAQ</a>
       </nav>
 
       <div class="header-controls">
-        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Przełącz na język polski">PL</button>
-        <a href="https://t.me" target="_blank" rel="noopener" class="button button-dark header-cta" data-i18n="nav_tg">Написать в Telegram ↗</a>
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Przełącz na polski">PL</button>
+        <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer" class="button button-dark header-cta">Написать в Telegram ↗</a>
         <button type="button" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
-          <span></span><span></span><span></span>
+          <span></span>
+          <span></span>
         </button>
       </div>
     </div>
   </header>
 
   <main>
+    <!-- Hero -->
     <section class="section-wrap hero">
       <div>
         <div class="eyebrow">
           <span class="eyebrow-dot"></span>
-          <span data-i18n="hero_eyebrow">Ваш проводник в мир покупок из Китая</span>
+          <span>Ваш проводник в мир покупок из Китая</span>
         </div>
-        <h1 data-i18n-html="hero_title">Покупки из Китая. <em>Просто и прозрачно.</em></h1>
-        <p class="hero-lead" data-i18n="hero_lead">
-          Выкуп товаров с 1688, Taobao, Poizon и Pinduoduo, проверка на нашем складе и доставка в Европу — с личным сопровождением на каждом этапе.
-        </p>
+        <h1>Покупки из Китая. <em>Просто и прозрачно.</em></h1>
+        <p class="hero-lead">Выкуп товаров с 1688, Taobao, Poizon и Pinduoduo, проверка на нашем складе и доставка в Европу — с личным сопровождением на каждом этапе.</p>
         <div class="hero-actions">
-          <a href="https://t.me" target="_blank" rel="noopener" class="button button-dark" data-i18n="hero_calc">Рассчитать заказ ↗</a>
-          <a href="#steps" class="text-link" data-i18n="hero_how">Как это работает ↓</a>
+          <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer" class="button button-dark">Рассчитать заказ ↗</a>
+          <a href="#steps" class="text-link">Как это работает ↓</a>
         </div>
         <div class="hero-trust">
-          <div><b>01</b> <span data-i18n="trust_1">Проверка перед отправкой</span></div>
-          <div><b>02</b> <span data-i18n="trust_2">Понятный расчёт</span></div>
-          <div><b>03</b> <span data-i18n="trust_3">Поддержка в Telegram</span></div>
+          <div><b>01</b> Проверка перед отправкой</div>
+          <div><b>02</b> Понятный расчёт</div>
+          <div><b>03</b> Поддержка в Telegram</div>
         </div>
       </div>
 
-      <aside class="order-card">
+      <div class="order-card">
         <div class="order-card-top">
           <div>
-            <span class="card-overline" data-i18n="card_overline">Личный кабинет</span>
-            <h2 data-i18n="card_title">Ваш заказ</h2>
+            <span class="card-overline">Личный кабинет</span>
+            <h2>Ваш заказ</h2>
           </div>
           <span class="order-number">№ 0248</span>
         </div>
@@ -71,159 +71,256 @@
           <table class="order-table">
             <thead>
               <tr>
-                <th data-i18n="th_item">Товар</th>
-                <th data-i18n="th_price">Цена</th>
-                <th data-i18n="th_status">Статус</th>
+                <th>Товар</th>
+                <th>Цена</th>
+                <th>Статус</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>
                   <span class="product-thumb">01</span>
-                  <span class="product-name" data-i18n="item_1">Свитшот oversize</span>
+                  <span class="product-name">Свитшот oversize</span>
                 </td>
                 <td>128 ¥</td>
-                <td><span class="status status-done" data-i18n="status_bought">Выкуплено</span></td>
+                <td><span class="status status-done">Выкуплено</span></td>
               </tr>
               <tr>
                 <td>
                   <span class="product-thumb thumb-two">02</span>
-                  <span class="product-name" data-i18n="item_2">Сумка плечевая</span>
+                  <span class="product-name">Сумка плечевая</span>
                 </td>
                 <td>220 ¥</td>
-                <td><span class="status status-way" data-i18n="status_way">В пути</span></td>
+                <td><span class="status status-way">В пути</span></td>
               </tr>
               <tr>
                 <td>
                   <span class="product-thumb thumb-three">03</span>
-                  <span class="product-name" data-i18n="item_3">Кеды белые</span>
+                  <span class="product-name">Кеды белые</span>
                 </td>
                 <td>158 ¥</td>
-                <td><span class="status status-done" data-i18n="status_bought">Выкуплено</span></td>
+                <td><span class="status status-done">Выкуплено</span></td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <div class="order-summary">
-          <div>
-            <span data-i18n="sum_goods">Стоимость товаров</span>
-            <strong>506,00 CNY</strong>
-          </div>
-          <div>
-            <span data-i18n="sum_fee">Комиссия сервиса</span>
-            <strong>5%</strong>
-          </div>
-          <div class="summary-total">
-            <span data-i18n="sum_total">Предварительный итог</span>
-            <strong>≈ 781 PLN</strong>
-          </div>
-          <p data-i18n="sum_note">Пример расчёта. Стоимость доставки рассчитывается отдельно.</p>
+          <div><span>Стоимость товаров</span> <strong>506,00 CNY</strong></div>
+          <div><span>Комиссия сервиса</span> <strong>5%</strong></div>
+          <div class="summary-total"><span>Предварительный итог</span> <strong>≈ 781 PLN</strong></div>
+          <p>Пример расчёта. Стоимость доставки рассчитывается отдельно.</p>
         </div>
-      </aside>
+      </div>
     </section>
 
+    <!-- Strip -->
     <div class="intro-strip">
       <div class="section-wrap strip-inner">
         <span>ANGIE BY BUYCHINA</span>
-        <p data-i18n="strip_text">Китайские маркетплейсы — ближе, чем кажется.</p>
-        <span data-i18n="strip_sub">Покупайте с уверенностью</span>
+        <p>Китайские маркетплейсы — ближе, чем кажется.</p>
+        <span>Покупайте с уверенностью</span>
       </div>
     </div>
 
+    <!-- Why Angie -->
     <section id="about" class="section-wrap section-block">
       <div class="section-heading">
         <div>
-          <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="why_eyebrow">ПОЧЕМУ ANGIE</span>
-          </div>
-          <h2 data-i18n-html="why_title">Внимание к деталям. <em>Контроль на каждом этапе.</em></h2>
+          <span class="eyebrow">ПОЧЕМУ ANGIE</span>
+          <h2>Внимание к деталям. <em>Контроль на каждом этапе.</em></h2>
         </div>
-        <p data-i18n="why_lead">
-          Мы берём на себя коммуникацию с продавцами, выкуп, проверку и организацию доставки. Вы видите, что происходит с заказом, и знаете, за что платите.
-        </p>
+        <p>Мы берём на себя коммуникацию с продавцами, выкуп, проверку и организацию доставки. Вы видите, что происходит с заказом, и знаете, за что платите.</p>
       </div>
 
       <div class="feature-grid">
         <article class="feature-card">
-          <span class="feature-index" data-i18n="why_1_idx">01 / Качество</span>
+          <span class="feature-index">01 / Качество</span>
           <div class="feature-icon">✓</div>
-          <h3 data-i18n="why_1_title">Проверка товара</h3>
-          <p data-i18n="why_1_text">Сверяем товар с заказом, проверяем видимые дефекты и при необходимости отправляем фотоотчёт до отправки.</p>
+          <h3>Проверка товара</h3>
+          <p>Сверяем товар с заказом, проверяем видимые дефекты и при необходимости отправляем фотоотчёт до отправки.</p>
         </article>
 
         <article class="feature-card feature-card-dark">
-          <span class="feature-index" data-i18n="why_2_idx">02 / Прозрачность</span>
+          <span class="feature-index">02 / Прозрачность</span>
           <div class="feature-icon">₴</div>
-          <h3 data-i18n="why_2_title">Понятный расчёт</h3>
-          <p data-i18n="why_2_text">Показываем стоимость товара, курс, комиссию сервиса и отдельно рассчитываем логистику.</p>
+          <h3>Понятный расчёт</h3>
+          <p>Показываем стоимость товара, курс, комиссию сервиса и отдельно рассчитываем логистику.</p>
         </article>
 
         <article class="feature-card">
-          <span class="feature-index" data-i18n="why_3_idx">03 / Сопровождение</span>
+          <span class="feature-index">03 / Сопровождение</span>
           <div class="feature-icon">↗</div>
-          <h3 data-i18n="why_3_title">Личная поддержка</h3>
-          <p data-i18n="why_3_text">Помогаем найти товар по ссылке или фотографии и остаёмся на связи в Telegram.</p>
+          <h3>Личная поддержка</h3>
+          <p>Помогаем найти товар по ссылке или фотографии и остаёмся на связи в Telegram.</p>
         </article>
       </div>
     </section>
 
+    <!-- Platforms -->
     <section id="platforms" class="platform-section section-block">
       <div class="section-wrap">
-        <div class="center-heading">
-          <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="plat_eyebrow">НАШИ ПЛОЩАДКИ</span>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">НАШИ ПЛОЩАДКИ</span>
+            <h2>Находим нужное <em>в Китае</em></h2>
           </div>
-          <h2 data-i18n-html="plat_title">Находим нужное <em>в Китае</em></h2>
-          <p data-i18n="plat_lead">Работаем с популярными площадками — от повседневных вещей до брендовых товаров.</p>
+          <p>Работаем с популярными площадками — от повседневных вещей до брендовых товаров.</p>
         </div>
 
         <div class="platform-grid">
           <article class="platform-card">
             <span class="platform-count">01</span>
             <h3>Poizon <small>/ Dewu</small></h3>
-            <p data-i18n="plat_1_text">Обувь, одежда и аксессуары. Учитываем особенности площадки и проверки подлинности.</p>
-            <a href="https://t.me" target="_blank" rel="noopener" data-i18n="plat_more">О площадке ↗</a>
+            <p>Обувь, одежда и аксессуары. Учитываем особенности площадки и проверки подлинности.</p>
+            <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer">О площадке ↗</a>
           </article>
 
           <article class="platform-card">
             <span class="platform-count">02</span>
             <h3>Taobao</h3>
-            <p data-i18n="plat_2_text">Широкий выбор повседневных товаров, одежды, аксессуаров и локальных брендов.</p>
-            <a href="https://t.me" target="_blank" rel="noopener" data-i18n="plat_more">О площадке ↗</a>
+            <p>Широкий выбор повседневных товаров, одежды, аксессуаров и локальных брендов.</p>
+            <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer">О площадке ↗</a>
           </article>
 
           <article class="platform-card">
             <span class="platform-count">03</span>
             <h3>1688</h3>
-            <p data-i18n="plat_3_text">Оптовые предложения, производители и товары напрямую от поставщиков.</p>
-            <a href="https://t.me" target="_blank" rel="noopener" data-i18n="plat_more">О площадке ↗</a>
+            <p>Оптовые предложения, производители и товары напрямую от поставщиков.</p>
+            <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer">О площадке ↗</a>
           </article>
 
           <article class="platform-card">
             <span class="platform-count">04</span>
             <h3>Pinduoduo</h3>
-            <p data-i18n="plat_4_text">Повседневные находки и предложения в разных ценовых категориях.</p>
-            <a href="https://t.me" target="_blank" rel="noopener" data-i18n="plat_more">О площадке ↗</a>
+            <p>Повседневные находки и предложения в разных ценовых категориях.</p>
+            <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer">О площадке ↗</a>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Steps -->
     <section id="steps" class="section-wrap section-block">
       <div class="section-heading">
         <div>
-          <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="steps_eyebrow">ПРОСТОЙ ПРОЦЕСС</span>
-          </div>
-          <h2 data-i18n-html="steps_title">От ссылки до <em>получения</em></h2>
+          <span class="eyebrow">ПРОСТОЙ ПРОЦЕСС</span>
+          <h2>От ссылки до <em>получения</em></h2>
         </div>
-        <p data-i18n="steps_lead">Четыре понятных шага — мы сопровождаем заказ и сообщаем об изменении его статуса.</p>
+        <p>Четыре понятных шага — мы сопровождаем заказ и сообщаем об изменении его статуса.</p>
       </div>
 
       <div class="steps">
-        <script src="script.js"></script>
+        <div class="step">
+          <span>01</span>
+          <div>
+            <h3>Отправьте товар</h3>
+            <p>Пришлите ссылку или фото товара в Telegram. Мы уточним детали и подготовим расчёт.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span>02</span>
+          <div>
+            <h3>Подтвердите и оплатите</h3>
+            <p>Согласуем стоимость и условия. После подтверждения организуем выкуп у продавца.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span>03</span>
+          <div>
+            <h3>Проверка на складе</h3>
+            <p>После поступления проверим соответствие заказа и сообщим о результате.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span>04</span>
+          <div>
+            <h3>Отправка в Европу</h3>
+            <p>Согласуем доступный способ доставки и передадим информацию для отслеживания.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery -->
+    <section id="delivery" class="delivery-section">
+      <div class="section-wrap delivery-inner">
+        <div>
+          <span class="eyebrow eyebrow-light">ДОСТАВКА</span>
+          <h2>Из Китая <em>в Европу.</em></h2>
+          <p>Подберём доступный маршрут с учётом страны назначения, категории товара, веса и желаемого срока.</p>
+          <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer" class="button button-light">Уточнить доставку ↗</a>
+        </div>
+
+        <div class="delivery-facts">
+          <div>
+            <span class="fact-region">Страны СНГ</span>
+            <span class="fact-number">20–25 дней</span>
+            <span class="fact-label">ориентировочный срок доставки*</span>
+          </div>
+
+          <div>
+            <span class="fact-region">Страны ЕС — 3 тарифа</span>
+            <ul class="tariff-list">
+              <li><strong>Авиа:</strong> 8–12 дней</li>
+              <li><strong>Наземный:</strong> 30–35 дней</li>
+              <li><strong>Море:</strong> 55–60 дней</li>
+            </ul>
+          </div>
+
+          <p>*Сроки и доступность зависят от направления, товара и выбранного тарифа. Итоговые условия уточняются при расчёте заказа.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-wrap section-block faq-section">
+      <div class="center-heading">
+        <h2>Частые <em>вопросы</em></h2>
+        <p>Если не нашли ответ — напишите нам, и мы поможем разобраться.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Как узнать итоговую стоимость заказа?</summary>
+          <p>Отправьте ссылки или фотографии товаров. Мы подготовим расчёт с учётом цены, курса и комиссии. Доставка рассчитывается отдельно.</p>
+        </details>
+        <details>
+          <summary>Можно ли заказать товар по фотографии?</summary>
+          <p>Да, отправьте фотографию и, если есть, описание желаемого товара. Мы постараемся найти подходящие варианты.</p>
+        </details>
+        <details>
+          <summary>Проверяете ли вы товары перед отправкой?</summary>
+          <p>На складе проводится проверка соответствия заказа и видимых дефектов. Формат фотоотчёта согласуется при оформлении.</p>
+        </details>
+        <details>
+          <summary>Сколько занимает доставка?</summary>
+          <p>Для стран СНГ ориентировочный срок составляет 20–25 дней. Для стран ЕС доступны 3 тарифа: авиа (8–12 дней), наземный (30–35 дней) и море (55–60 дней). Фактический срок зависит от выбранного маршрута и страны назначения.</p>
+        </details>
+        <details>
+          <summary>В какие страны вы доставляете?</summary>
+          <p>Напишите нам страну и город получения — мы уточним доступные варианты доставки.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section-wrap contact-section">
+      <div class="contact-card">
+        <span class="eyebrow eyebrow-light">ВАШ ЗАКАЗ НАЧИНАЕТСЯ ЗДЕСЬ</span>
+        <h2>Нашли то, что искали?</h2>
+        <p>Отправьте ссылку или фотографию товара. Поможем с поиском и подготовим расчёт.</p>
+        <a href="https://t.me/lisahelin" target="_blank" rel="noopener noreferrer" class="button button-light">Написать в Telegram ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">Angie <span>by BuyChina</span></div>
+    <div>Выкуп и доставка товаров из Китая в Европу</div>
+    <div>© <span id="current-year">2026</span> Angie by BuyChina</div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
+</html>

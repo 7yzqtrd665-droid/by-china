@@ -63,10 +63,16 @@ const pairs = [
   ["Из Китая в Европу.", "Z Chin do Europy."],
   ["Подберём доступный маршрут с учётом страны назначения, категории товара, веса и желаемого срока.", "Dobierzemy odpowiednią trasę z uwzględnieniem kraju docelowego, kategorii produktu, wagi oraz oczekiwanego czasu."],
   ["Уточнить доставку ↗", "Zapytaj o dostawę ↗"],
-  ["15–25 дней", "15–25 dni"],
+  ["Страны СНГ", "Kraje WNP"],
+  ["20–25 дней", "20–25 dni"],
   ["ориентировочный срок доставки*", "orientacyjny czas dostawy*"],
-  ["2 варианта маршрута", "2 warianty trasy"],
-  ["авиа и комбинированный*", "lotnicza i łączona*"],
+  ["Страны ЕС — 3 тарифа", "Kraje UE — 3 taryfy"],
+  ["Авиа:", "Lotnicza:"],
+  ["8–12 дней", "8–12 dni"],
+  ["Наземный:", "Lądowa:"],
+  ["30–35 дней", "30–35 dni"],
+  ["Море:", "Morska:"],
+  ["55–60 дней", "55–60 dni"],
   ["*Сроки и доступность зависят от направления, товара и выбранного тарифа. Итоговые условия уточняются при расчёте заказа.", "*Terminy i dostępność zależą od kierunku, rodzaju towaru oraz wybranej taryfy. Ostateczne warunki ustalane są przy wycenie zamówienia."],
   ["Частые вопросы", "Częste pytania"],
   ["Если не нашли ответ — напишите нам, и мы поможем разобраться.", "Jeśli nie znalazłeś odpowiedzi — napisz do nas, chętnie pomożemy."],
@@ -77,7 +83,7 @@ const pairs = [
   ["Проверяете ли вы товары перед отправкой?", "Czy sprawdzacie produkty przed wysyłką?"],
   ["На складе проводится проверка соответствия заказа и видимых дефектов. Формат фотоотчёта согласуется при оформлении.", "W magazynie sprawdzamy zgodność z zamówieniem oraz widoczne wady. Format fotorelacji ustalamy przy składaniu zamówienia."],
   ["Сколько занимает доставка?", "Ile trwa dostawa?"],
-  ["Ориентировочный срок — 15–25 дней с момента отправки со склада. Фактический срок зависит от маршрута и страны назначения.", "Orientacyjny czas to 15–25 dni od momentu nadania z magazynu. Rzeczywisty czas zależy od trasy i kraju docelowego."],
+  ["Для стран СНГ ориентировочный срок составляет 20–25 дней. Для стран ЕС доступны 3 тарифа: авиа (8–12 дней), наземный (30–35 дней) и море (55–60 дней). Фактический срок зависит от выбранного маршрута и страны назначения.", "Dla krajów WNP orientacyjny czas dostawy wynosi 20–25 dni. Dla krajów UE dostępne są 3 taryfy: lotnicza (8–12 dni), lądowa (30–35 dni) oraz morska (55–60 dni). Rzeczywisty czas zależy od wybranej trasy i kraju docelowego."],
   ["В какие страны вы доставляете?", "Do jakich krajów realizujecie dostawy?"],
   ["Напишите нам страну и город получения — мы уточним доступные варианты доставки.", "Napisz nam kraj i miasto odbioru — sprawdzimy dostępne opcje dostawy."],
   ["ВАШ ЗАКАЗ НАЧИНАЕТСЯ ЗДЕСЬ", "TWOJE ZAMÓWIENIE ZACZYNA SIĘ TUTAJ"],
@@ -122,7 +128,6 @@ document.addEventListener("DOMContentLoaded", () => {
     elements.forEach(el => {
       if (!el || el.id === "lang-toggle") return;
 
-      // Проверяем элементы без вложенных тегов или с только текстовыми узлами
       el.childNodes.forEach(node => {
         if (node.nodeType === Node.TEXT_NODE) {
           const text = norm(node.textContent);
@@ -133,41 +138,48 @@ document.addEventListener("DOMContentLoaded", () => {
             }
           });
         }
-});
-});
-if (langToggle) {
-langToggle.textContent = isPl ? "RU" : "PL";
-langToggle.setAttribute("aria-label", isPl ? "Переключить на русский" : "Przełącz na polski");
-}
-localStorage.setItem("site_lang", lang);
-currentLang = lang;
-}
-if (langToggle) {
-langToggle.addEventListener("click", () => {
-translatePage(currentLang === "ru" ? "pl" : "ru");
-});
-}
-if (currentLang === "pl") {
-translatePage("pl");
-}
-if (toggle && nav) {
-toggle.addEventListener("click", () => {
-const isOpen = nav.classList.toggle("is-open");
-toggle.setAttribute("aria-expanded", String(isOpen));
-});
-nav.querySelectorAll("a").forEach(link => {
-link.addEventListener("click", () => {
-nav.classList.remove("is-open");
-toggle.setAttribute("aria-expanded", "false");
-});
-});
-document.addEventListener("keydown", event => {
-if (event.key === "Escape") {
-nav.classList.remove("is-open");
-toggle.setAttribute("aria-expanded", "false");
-}
-});
-}
-const year = document.querySelector("#current-year");
-if (year) year.textContent = new Date().getFullYear();
+      });
+    });
+
+    if (langToggle) {
+      langToggle.textContent = isPl ? "RU" : "PL";
+      langToggle.setAttribute("aria-label", isPl ? "Переключить на русский" : "Przełącz na polski");
+    }
+    localStorage.setItem("site_lang", lang);
+    currentLang = lang;
+  }
+
+  if (langToggle) {
+    langToggle.addEventListener("click", () => {
+      translatePage(currentLang === "ru" ? "pl" : "ru");
+    });
+  }
+
+  if (currentLang === "pl") {
+    translatePage("pl");
+  }
+
+  if (toggle && nav) {
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  const year = document.querySelector("#current-year");
+  if (year) year.textContent = new Date().getFullYear();
 });
